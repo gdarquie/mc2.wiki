@@ -1,5 +1,6 @@
 # Ajout des directors de films aux numbers qui n'en ont pas
-`
+
+```
 INSERT INTO number_has_director
 (
 SELECT n.number_id as number_id, r.person_id as person_id FROM film f
@@ -11,4 +12,4 @@ LEFT JOIN number_has_director r ON r.number_id = n.number_id
 WHERE r.number_id is null
 )
 );
-`
+```
